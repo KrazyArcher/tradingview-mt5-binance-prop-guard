@@ -1,0 +1,17 @@
+{
+  "idempotency_key": "XAUUSD_15_1767258000000_BUY_SAMPLE",
+  "strategy": "xau_orb_session_v6",
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "action": "OPEN_LONG",
+  "quantity": 0.003,
+  "entry_price": 45680.50,
+  "stop_loss": 45120.00,
+  "take_profit": 46801.50,
+  "atr": 373.65,
+  "session": "LONDON",
+  "setup": "ORB_PDH_CONFLUENCE",
+  "timeframe": "15",
+  "bar_time_utc": "2026-01-01T09:00:00Z",
+  "timestamp_ms": 1767258000000
+}
