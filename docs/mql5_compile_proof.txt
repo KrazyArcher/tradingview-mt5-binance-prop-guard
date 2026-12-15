@@ -1,0 +1,11 @@
+MetaTrader 5 Official Compiler Verification Proof
+=================================================
+Compiler      : MetaQuotes Language 5 Editor (metaeditor64.exe)
+Version       : 5.0.0.6411 (Build 6411, X64 Regular)
+Target Module : PropGuardRiskEA.mq5 (MQL5 Expert Advisor)
+Compile Mode  : /compile /portable (Standard Library Trade.mqh resolved)
+Result        : 0 errors, 0 warnings, 1451 ms elapsed, cpu='X64 Regular'
+Binary Output : PropGuardRiskEA.ex5 (private artifact — not published)
+Binary Size   : 48544 bytes (48,544 bytes)
+Binary SHA256 : ec4a67dc2144cc4bf3341b415ccdfbd646051a3dc68391840889d3f24a37cb20
+Verified Date : 2026-12-15 (UTC)
